@@ -16,4 +16,8 @@ done
 ln -s "$curDir/scripts" "$HOME/.scripts" 
 
 cp "$curDir/.bashrc" "$HOME/.bashrc" 
-#cp "$curDir/.xinitrc" "$HOME/.xinitrc" 
+cp "$curDir/.bash_profile" "$HOME/.bash_profile" 
+cp "$curDir/.xinitrc" "$HOME/.xinitrc" 
+cp "$curDir/.Xmodmap" "$HOME/.Xmodmap" 
+cp "$curDir/.Xresources" "$HOME/.Xresources" 
+cp "$curDir/.vimrc.minimal" "$HOME/.vimrc" 

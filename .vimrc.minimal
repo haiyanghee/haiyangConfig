@@ -1,0 +1,40 @@
+"enable mouse
+""set mouse=a
+"disable mouse
+set mouse=
+set noswapfile
+set incsearch
+set showmatch
+set encoding=utf-8
+set backspace=indent,eol,start
+set hlsearch
+set number
+"relative line numbers on all files!
+set relativenumber
+set laststatus=2
+set ruler
+set tabstop=4 shiftwidth=4 expandtab
+set autoread
+set ignorecase
+set smartcase
+
+syntax on
+filetype on
+filetype indent on
+filetype plugin on
+
+colorscheme desert
+"this makes the ~ lines at end of the file to have the same color as normal color
+highlight link EndOfBuffer Normal
+
+"make search highlight to be yellow and text to be black 
+highlight Search ctermbg=yellow ctermfg=black
+
+"allows switching buffers without saving
+set hidden
+
+" When editing a file, always jump to the last known cursor position.
+autocmd BufReadPost *
+  \ if line("'\"") >= 1 && line("'\"") <= line("$") && &ft !~# 'commit'
+  \ |   exe "normal! g`\""
+  \ | endif

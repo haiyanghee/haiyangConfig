@@ -1,3 +1,3 @@
 #!/bin/bash
-sudo /home/haiyang/.scripts/stopWifi.sh
-sudo /home/haiyang/.scripts/connectToWifi.sh
+sudo /home/$USER/.scripts/stopWifi.sh
+sudo /home/$USER/.scripts/connectToWifi.sh
