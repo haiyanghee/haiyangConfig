@@ -4,7 +4,8 @@
 #xsetwacom set 23 MapToOutput HDMI-A-0
 #xsetwacom set 24 MapToOutput HDMI-A-0
 
-SCREEN="HDMI-A-0"
+#SCREEN="HDMI-A-0"
+SCREEN="HDMI-1"
 
 tabletnum=$(xsetwacom list | grep -iw stylus |grep -wo "[0-9]*")
 

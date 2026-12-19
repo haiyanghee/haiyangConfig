@@ -15,8 +15,11 @@ XF86AudioMicMute
 super + shift + s
         ~/.scripts/sp.sh
 
+#https://github.com/flameshot-org/flameshot/issues/2496 (sometimes) flameshot can't copy to clipboard if daemon is not running
+#if you don't wanna run the daemon in the background just pipe it to xclip
+#flameshot gui
 super + s
-        flameshot gui
+    flameshot gui --raw | xclip -sel clip -t image/png
 Print
         scrot ~/Screenshots/%s_%H%M_%d.%m.%Y_$wx$h.png
 

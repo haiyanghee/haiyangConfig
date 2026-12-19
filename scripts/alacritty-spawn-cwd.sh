@@ -10,6 +10,8 @@
 # If the script is run with a non-Alacritty window in focus or a non-compliant
 # version of Alacritty, an instance will be spawned in the user's $HOME.
 
+st
+exit 0
 
 #for alacritty
 #termCmdXcwd="alacritty --working-directory "$(xcwd)""
