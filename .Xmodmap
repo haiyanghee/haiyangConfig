@@ -1,1 +1,5 @@
+!make the "right click" key on my keyboard do nothing lol (it's beside Super_R)
 keycode 135 = NoSymbol
+!for some reason keyd (or X11) mays F13 to XF86Tools, which is keycode 191
+!we'll remap it back to F13 lol
+keycode 191 = F13 NoSymbol F13
