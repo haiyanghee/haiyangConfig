@@ -129,8 +129,8 @@ export dellFreebsdIP="192.168.0.69"
 alias sshDellFreebsd="ssh haiyang@${dellFreebsdIP}"
 alias sshAfs="ssh -Y haihe3j1@orw-afsdev-bm95.wv.mentorg.com"
 
-export http_proxy=""
-export https_proxy=""
+#export http_proxy=""
+#export https_proxy=""
 
 badresponse=("soo bad wdf" "jared god me bad carry mee" "soo trash wdf" "soo badd" "sooobaddwdffff" "I wish I can do this with one fold")
 
