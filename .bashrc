@@ -160,12 +160,14 @@ export WINELOADER=/usr/lib/i386-linux-gnu/deepin-wine5/wine
 export WINESERVER=/usr/lib/i386-linux-gnu/deepin-wine5/wineserver
 
 # Git stuff
-if [[ $PS1 && -f /usr/share/git/git-prompt.sh ]]; then
-    source /usr/share/git/git-prompt.sh
+if [[ $PS1 && -f "/usr/lib/git-core/git-sh-prompt" ]]; then
+    source /usr/lib/git-core/git-sh-prompt 
 
     export GIT_PS1_SHOWDIRTYSTATE=1
     export GIT_PS1_SHOWSTASHSTATE=1
     export GIT_PS1_SHOWUNTRACKEDFILES=1
+
+    use_color=true
 
     if ${use_color} ; then
         PS1='\[\e[1;92m\]\u@\h\[\e[m\] \[\e[1;94m\]\w\[\e[m\] \[\e[1;91m\]$(__git_ps1 "(%s)")\[\e[m\]\[\e[1;92m\]\$\[\e[m\] \[\e[1;0m\]'
@@ -173,6 +175,17 @@ if [[ $PS1 && -f /usr/share/git/git-prompt.sh ]]; then
         PS1='\u \W $(__git_ps1 "(%s)")\$ '
     fi
 
+fi
+
+# enable programmable completion features (you don't need to enable
+# this, if it's already enabled in /etc/bash.bashrc and /etc/profile
+# sources /etc/bash.bashrc).
+if ! shopt -oq posix; then
+  if [ -f /usr/share/bash-completion/bash_completion ]; then
+    . /usr/share/bash-completion/bash_completion
+  elif [ -f /etc/bash_completion ]; then
+    . /etc/bash_completion
+  fi
 fi
 
 
@@ -187,6 +200,9 @@ export NVIM_LISTEN_ADDRESS=/tmp/nvimsocket
 export HISTCONTROL=ignoreboth:erasedups
 # append to the history instead of overwriting (good for multiple connections)
 shopt -s histappend
+
+# added by puppet I think
+. "/home/z004z93m/.acme.sh/acme.sh.env"
 
 #[ -f ~/.fzf.bash ] && source ~/.fzf.bash
 wallpaper=/home/haiyang/.config/wallpaper/dracula_arch.png
